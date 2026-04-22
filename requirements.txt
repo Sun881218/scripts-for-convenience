@@ -1,0 +1,14 @@
+# Scripts for Convenience 🛠️
+
+A collection of handy Python scripts to boost daily productivity.
+
+> Automate boring stuff, focus on what matters.
+
+## 📌 Features
+
+- File & folder automation
+- System reminders & utilities
+- Network & information tools
+- Office / data processing helpers
+
+## 🚀 Quick Start
